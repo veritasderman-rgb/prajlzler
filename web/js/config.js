@@ -6,7 +6,7 @@ window.AP_CONFIG = {
   googleAdsId: '',          // např. 'AW-123456789'
   googleAdsFormLabel: '',   // štítek konverze „odeslaný formulář“, např. 'AbCdEfGhIjKlMnOp'
   googleAdsCallLabel: '',   // štítek konverze „kliknutí na telefon“
-  ga4Id: '',                // např. 'G-XXXXXXXXXX' (Google Analytics 4), nepovinné
+  ga4Id: 'G-XDBSM9BXK3',              // např. 'G-XXXXXXXXXX' (Google Analytics 4), nepovinné
   sklikConversionId: '',    // číselné ID konverze Sklik, např. '100012345'
   sklikConversionValue: 0   // hodnota konverze Sklik v Kč (0 = bez hodnoty)
 };
